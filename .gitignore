@@ -21,3 +21,6 @@ ipch/
 *.pdb
 *.ilk
 *.VC.db
+
+/src/data/profiles.txt
+/src/data/rankings.txt
