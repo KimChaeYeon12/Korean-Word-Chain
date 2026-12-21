@@ -6,7 +6,7 @@
 
 <img alt="C++17" src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square"> <img alt="SFML 3.0.2" src="https://img.shields.io/badge/SFML-3.0.2-578826?style=flat-square"> <img alt="Windows" src="https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square">
 
-[**컴퓨터 대전과 두음법칙 · 1분 3초**](https://github.com/KimChaeYeon12/Korean-Word-Chain/releases/download/presentation/Korean-Word-Chain-ai.mp4) · [전체 영상 · 3분 12초](https://github.com/KimChaeYeon12/Korean-Word-Chain/releases/download/presentation/Korean-Word-Chain.mp4) · [발표 자료](https://github.com/KimChaeYeon12/Korean-Word-Chain/releases/download/presentation/Korean-Word-Chain.pptx) · [소스 코드](src/)
+[**컴퓨터 대전과 두음법칙 · 1분 3초**](https://github.com/KimChaeYeon12/Korean-Word-Chain/releases/download/presentation/Korean-Word-Chain-ai.mp4) · [전체 영상 · 3분 12초](https://github.com/KimChaeYeon12/Korean-Word-Chain/releases/download/presentation/Korean-Word-Chain.mp4) · [발표 자료](https://github.com/KimChaeYeon12/Korean-Word-Chain/releases/download/presentation/Korean-Word-Chain.pptx) · [소스 코드](Korean-Word-Chain/src/)
 
 </div>
 
@@ -36,7 +36,7 @@
 
 ## 시연 영상
 
-[![컴퓨터 대전과 두음법칙 · 1분 3초 미리보기](docs/demo/preview.gif)](https://github.com/KimChaeYeon12/Korean-Word-Chain/releases/download/presentation/Korean-Word-Chain-ai.mp4)
+[![컴퓨터 대전과 두음법칙 · 1분 3초 미리보기](Korean-Word-Chain/docs/demo/preview.gif)](https://github.com/KimChaeYeon12/Korean-Word-Chain/releases/download/presentation/Korean-Word-Chain-ai.mp4)
 
 전체 영상 00:36~01:39 구간에서는 규칙 설정과 컴퓨터 대전을 볼 수 있습니다. 02:15부터는 어려움 난이도에서 선택 규칙을 적용합니다.
 
@@ -54,11 +54,11 @@
 
 | 담당 영역 | 구현 내용 | 주요 코드 |
 | --- | --- | --- |
-| 후보 탐색 | 가능한 시작 글자별로 사전을 조회해 이미 쓴 단어와 중복 후보를 제외합니다. | [legalCandidatesWithCounts](src/ComputerAI.cpp#L135) |
-| 규칙 적용 | 현재 설정에서 쓸 수 있는 단어와 한방 단어 제한을 확인합니다. | [getLegalCandidates](src/ComputerAI.cpp#L157) |
-| 다음 답 계산 | 평가 중인 단어를 사용 이력에 임시로 넣고 다음 차례의 유효 후보 수를 계산합니다. | [countReplies](src/ComputerAI.cpp#L163) |
-| 난이도별 선택 | 단어의 친숙도, 길이, 이어 갈 수 있는 답의 수를 난이도에 맞게 평가합니다. | [chooseWord](src/ComputerAI.cpp#L170) |
-| 새 라운드 | 사전 버전과 게임 설정별로 시작 후보를 저장하고 남은 답이 있는지 재확인합니다. | [chooseOpening](src/ComputerAI.cpp#L219) |
+| 후보 탐색 | 가능한 시작 글자별로 사전을 조회해 이미 쓴 단어와 중복 후보를 제외합니다. | [legalCandidatesWithCounts](Korean-Word-Chain/src/ComputerAI.cpp#L135) |
+| 규칙 적용 | 현재 설정에서 쓸 수 있는 단어와 한방 단어 제한을 확인합니다. | [getLegalCandidates](Korean-Word-Chain/src/ComputerAI.cpp#L157) |
+| 다음 답 계산 | 평가 중인 단어를 사용 이력에 임시로 넣고 다음 차례의 유효 후보 수를 계산합니다. | [countReplies](Korean-Word-Chain/src/ComputerAI.cpp#L163) |
+| 난이도별 선택 | 단어의 친숙도, 길이, 이어 갈 수 있는 답의 수를 난이도에 맞게 평가합니다. | [chooseWord](Korean-Word-Chain/src/ComputerAI.cpp#L170) |
+| 새 라운드 | 사전 버전과 게임 설정별로 시작 후보를 저장하고 남은 답이 있는지 재확인합니다. | [chooseOpening](Korean-Word-Chain/src/ComputerAI.cpp#L219) |
 
 ## 컴퓨터의 단어 선택 과정
 
@@ -81,11 +81,11 @@ flowchart TD
 
 | 우리말만 사용 설정 | 어려움 난이도와 선택 규칙 |
 | :---: | :---: |
-| ![우리말만 사용 설정](docs/demo/option.jpg) | ![어려움 난이도와 선택 규칙](docs/demo/hard.jpg) |
+| ![우리말만 사용 설정](Korean-Word-Chain/docs/demo/option.jpg) | ![어려움 난이도와 선택 규칙](Korean-Word-Chain/docs/demo/hard.jpg) |
 
 | 세 가지 규칙을 적용한 게임 시작 | 미등록 단어 입력 안내 |
 | :---: | :---: |
-| ![세 가지 규칙을 적용한 게임 시작](docs/demo/rules.jpg) | ![미등록 단어 입력 안내](docs/demo/limit.jpg) |
+| ![세 가지 규칙을 적용한 게임 시작](Korean-Word-Chain/docs/demo/rules.jpg) | ![미등록 단어 입력 안내](Korean-Word-Chain/docs/demo/limit.jpg) |
 
 </details>
 
@@ -96,11 +96,11 @@ flowchart TD
 
 | 쉬움 난이도의 단어 대결 | 두음법칙이 적용된 대결 |
 | :---: | :---: |
-| ![쉬움 난이도의 단어 대결](docs/demo/answer.jpg) | ![두음법칙이 적용된 대결](docs/demo/initial.jpg) |
+| ![쉬움 난이도의 단어 대결](Korean-Word-Chain/docs/demo/answer.jpg) | ![두음법칙이 적용된 대결](Korean-Word-Chain/docs/demo/initial.jpg) |
 
 | 사용자와 컴퓨터의 교대 진행 | 차례와 다음 시작 글자 안내 |
 | :---: | :---: |
-| ![사용자와 컴퓨터의 교대 진행](docs/demo/counter.jpg) | ![차례와 다음 시작 글자 안내](src/docs/screenshots/redesign/02_word_chain.png) |
+| ![사용자와 컴퓨터의 교대 진행](Korean-Word-Chain/docs/demo/counter.jpg) | ![차례와 다음 시작 글자 안내](Korean-Word-Chain/src/docs/screenshots/redesign/02_word_chain.png) |
 
 </details>
 
@@ -111,33 +111,34 @@ flowchart TD
 
 | 컴퓨터가 답하지 못해 새 라운드 시작 | 이전 라운드에서 쓴 단어의 재사용 제한 |
 | :---: | :---: |
-| ![컴퓨터가 답하지 못해 새 라운드 시작](docs/demo/round.jpg) | ![이전 라운드에서 쓴 단어의 재사용 제한](docs/demo/restart.jpg) |
+| ![컴퓨터가 답하지 못해 새 라운드 시작](Korean-Word-Chain/docs/demo/round.jpg) | ![이전 라운드에서 쓴 단어의 재사용 제한](Korean-Word-Chain/docs/demo/restart.jpg) |
 
 </details>
 
 ## 프로젝트 구조
 
+아래 경로는 [`Korean-Word-Chain/`](Korean-Word-Chain/) 폴더를 기준으로 합니다.
+
 | 경로 | 설명 |
 | --- | --- |
-| [`README.md`](README.md) | 프로젝트 개요, 담당 기능, 시연 영상과 코드 설명 |
-| [`src/prototype.sln`](src/prototype.sln) | 게임 솔루션 |
-| [`src/ComputerAI.h`](src/ComputerAI.h) | 컴퓨터 대전 인터페이스와 시작 단어 후보 저장 |
-| [`src/ComputerAI.cpp`](src/ComputerAI.cpp) | 후보 탐색, 난이도별 평가, 시작 단어 선택 |
-| [`src/RuleChecker.cpp`](src/RuleChecker.cpp) | 두음법칙과 단어 사용 규칙 판정 |
-| [`src/Dictionary.cpp`](src/Dictionary.cpp) | 사전 로딩과 시작 글자별 검색 |
-| [`src/GameManager.cpp`](src/GameManager.cpp) | 차례 및 라운드 진행, 점수 처리 |
-| [`src/SfmlApplication.cpp`](src/SfmlApplication.cpp) | 게임 화면과 입력 처리 |
-| [`src/data/`](src/data/) | 단어 사전과 게임 리소스 |
-| [`src/third_party/SFML-3.0.2/`](src/third_party/SFML-3.0.2/) | SFML 라이브러리 |
-| [`docs/demo/`](docs/demo/) | 기능별 화면과 시연 영상 미리보기 |
+| [`src/prototype.sln`](Korean-Word-Chain/src/prototype.sln) | 게임 솔루션 |
+| [`src/ComputerAI.h`](Korean-Word-Chain/src/ComputerAI.h) | 컴퓨터 대전 인터페이스와 시작 단어 후보 저장 |
+| [`src/ComputerAI.cpp`](Korean-Word-Chain/src/ComputerAI.cpp) | 후보 탐색, 난이도별 평가, 시작 단어 선택 |
+| [`src/RuleChecker.cpp`](Korean-Word-Chain/src/RuleChecker.cpp) | 두음법칙과 단어 사용 규칙 판정 |
+| [`src/Dictionary.cpp`](Korean-Word-Chain/src/Dictionary.cpp) | 사전 로딩과 시작 글자별 검색 |
+| [`src/GameManager.cpp`](Korean-Word-Chain/src/GameManager.cpp) | 차례 및 라운드 진행, 점수 처리 |
+| [`src/SfmlApplication.cpp`](Korean-Word-Chain/src/SfmlApplication.cpp) | 게임 화면과 입력 처리 |
+| [`src/data/`](Korean-Word-Chain/src/data/) | 단어 사전과 게임 리소스 |
+| [`src/third_party/SFML-3.0.2/`](Korean-Word-Chain/src/third_party/SFML-3.0.2/) | SFML 라이브러리 |
+| [`docs/demo/`](Korean-Word-Chain/docs/demo/) | 기능별 화면과 시연 영상 미리보기 |
 
 ## 주요 코드 구성
 
 ### 직전 단어에 이어 답하기
 
-[legalCandidatesWithCounts](src/ComputerAI.cpp#L135)는 두음법칙을 적용해 가능한 첫 글자를 구합니다. 각 글자로 사전을 검색하고 이미 쓴 단어와 중복 후보를 뺍니다. 한방 단어를 금지한 경우에는 다음 사람이 이을 수 있는 답이 남는지도 확인합니다.
+[legalCandidatesWithCounts](Korean-Word-Chain/src/ComputerAI.cpp#L135)는 두음법칙을 적용해 가능한 첫 글자를 구합니다. 각 글자로 사전을 검색하고 이미 쓴 단어와 중복 후보를 뺍니다. 한방 단어를 금지한 경우에는 다음 사람이 이을 수 있는 답이 남는지도 확인합니다.
 
-[chooseWord](src/ComputerAI.cpp#L170)는 후보가 없으면 `std::nullopt`를 반환합니다. 이후 점수 계산과 라운드 전환은 [GameManager](src/GameManager.cpp)에서 처리합니다.
+[chooseWord](Korean-Word-Chain/src/ComputerAI.cpp#L170)는 후보가 없으면 `std::nullopt`를 반환합니다. 이후 점수 계산과 라운드 전환은 [GameManager](Korean-Word-Chain/src/GameManager.cpp)에서 처리합니다.
 
 ### 난이도별 단어 선택
 
@@ -151,10 +152,10 @@ flowchart TD
 
 ### 새 라운드의 첫 단어
 
-[chooseOpening](src/ComputerAI.cpp#L219)은 사전 버전과 난이도, 선택 규칙을 기준으로 첫 단어 후보를 저장합니다. 같은 설정으로 다음 라운드를 시작하면 기존 목록에서 이미 쓴 단어를 제외합니다. 남은 후보가 없으면 전체 목록을 다시 평가합니다.
+[chooseOpening](Korean-Word-Chain/src/ComputerAI.cpp#L219)은 사전 버전과 난이도, 선택 규칙을 기준으로 첫 단어 후보를 저장합니다. 같은 설정으로 다음 라운드를 시작하면 기존 목록에서 이미 쓴 단어를 제외합니다. 남은 후보가 없으면 전체 목록을 다시 평가합니다.
 
 ## 라이선스
 
 게임 화면을 그리거나 사용자 입력을 처리할 때 SFML 3.0.2를 사용했습니다.
 
-SFML 라이선스 원문은 [license.md](src/third_party/SFML-3.0.2/license.md)에서 확인할 수 있습니다.
+SFML 라이선스 원문은 [license.md](Korean-Word-Chain/src/third_party/SFML-3.0.2/license.md)에서 확인할 수 있습니다.
